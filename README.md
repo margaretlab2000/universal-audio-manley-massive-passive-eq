@@ -62,3 +62,4 @@ Set every band to flat, then move one band at a time and listen for ten seconds 
 Universal Audio and Manley are trademarks of their respective owners. Massive Passive EQ is a Universal Audio product, and this page is an independent write-up with no affiliation to either company.
 
 <!-- m:3d1397495f -->
+
